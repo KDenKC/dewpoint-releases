@@ -10,8 +10,6 @@ Dewpoint makes moving games between those drives painless. Press **Play** on a g
 
 **[Download the latest version](https://github.com/KDenKC/dewpoint-releases/releases/latest)**: run `Dewpoint-Setup-<version>.exe`. Windows 10 or 11 with Steam. It installs for your account only, no admin needed.
 
-Formerly **Steam Parking**: installed copies moved over by themselves, settings and all.
-
 ![One Steam, every drive: how Dewpoint moves games between your drives](docs/one-steam.jpg)
 
 ## Pressing Play
